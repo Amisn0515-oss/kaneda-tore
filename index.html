@@ -266,7 +266,7 @@ if (typeof module !== "undefined") module.exports = Rules;
      ========================================================================= -->
 <script id="data">
 /*DATA-BEGIN*/
-var DATA = {"roots":[{"key":"kaneda","label":"金田流","prefix":"f5d6c3d3c4f4f6g5e6f7"}],"engine":"Egaroucid for Console 7.8.2","level":27,"generated":"2026-12-17","maxloss":4,"patterns":[
+var DATA = {"roots":[{"key":"kaneda","label":"金田流","prefix":"f5d6c3d3c4f4f6g5e6f7","main":"12手目 白c7","start":"12手目は c7、そのあとは白の最善手を打ってください。"},{"key":"nokan","label":"ノーカン c6","prefix":"f5d6c3d3c4f4f6g5c6","main":"17手目 黒b5 まで指定の進行","start":"16手目までは決めた進行を、そのあとは白の最善手を打ってください。","line":"f5d6c3d3c4f4f6g5c6e3d7c5e6d8g4f3b5","only":true}],"engine":"Egaroucid for Console 7.8.2","level":27,"generated":"2026-12-17","maxloss":4,"patterns":[
 {"id":"kaneda:main","root":"kaneda","no":1,"loss":"best","final":4,"moves":"d7c7e3c5c6b5g3d8g4f3h6e7g6d2b6b4e2a5b3c2a6g7h8h7c8a4e8h4h5f1h3a7g8g2f2g1b1c1e1a1d1b8a8b7a3f8b2a2h1h2","ev":[2,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4],"alt":{"9":["b3"],"15":["b3","a5"],"17":["e1"],"19":["a2"],"21":["h7"],"39":["f8","b8"]}},
 {"id":"kaneda:11c6","root":"kaneda","no":2,"ply":11,"mv":"c6","best":"d7","loss":2,"final":0,"moves":"c6c5g3f3e3c7g4e7h6e2f2g6d7e8b4f1h7d2b6b3c2d1a3a6c1b5a5a4a7b2g7b1e1h4h3h5g2g1h1h2f8d8c8h8g8b8b7a1a2a8","ev":[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],"alt":{"9":["h4"],"13":["f1"],"15":["d2"],"23":["b2"],"25":["a4"]}},
 {"id":"kaneda:11c7","root":"kaneda","no":3,"ply":11,"mv":"c7","best":"d7","loss":2,"final":2,"moves":"c7c5g3e7e3d7h6d2c6b3g6f2e1g4d8b5e8b6a6c8b8g1a5h4h3h2f3a4e2g2f1d1c2c1b4a7a2g8f8a8h1h5g7a3b1a1b2h8h7b7","ev":[0,-1,0,-1,0,-1,0,-1,0,-1,0,-1,0,-1,0,0,0,0,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2],"alt":{"3":["e3"],"11":["b4"],"19":["b7","h2"],"23":["a4"],"27":["g2"],"29":["b4"],"31":["b4"],"41":["a3"]}},
@@ -310,7 +310,8 @@ var DATA = {"roots":[{"key":"kaneda","label":"金田流","prefix":"f5d6c3d3c4f4f
 {"id":"kaneda:53b2","root":"kaneda","no":41,"ply":53,"mv":"b2","best":"a8","loss":2,"final":2,"moves":"d7c7e3c5c6b5g3d8g4f3h6e7g6d2b6b4e2a5b3c2a6g7h8h7c8a4e8h4h5f1h3a7g8g2f2g1b1c1e1a1d1b8b2f8a8b7a3a2h1h2","ev":[2,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,2,2,2,2,2,2,2,2],"alt":{"9":["b3"],"15":["b3","a5"],"17":["e1"],"19":["a2"],"21":["h7"],"39":["f8","b8"],"43":["b7"]}},
 {"id":"kaneda:55a2","root":"kaneda","no":42,"ply":55,"mv":"a2","best":"a3","loss":2,"final":2,"moves":"d7c7e3c5c6b5g3d8g4f3h6e7g6d2b6b4e2a5b3c2a6g7h8h7c8a4e8h4h5f1h3a7g8g2f2g1b1c1e1a1d1b8a8b7a2a3b2f8h1h2","ev":[2,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,2,2,2,2,2,2],"alt":{"9":["b3"],"15":["b3","a5"],"17":["e1"],"19":["a2"],"21":["h7"],"39":["f8","b8"],"45":["f8"]}},
 {"id":"kaneda:55b2","root":"kaneda","no":43,"ply":55,"mv":"b2","best":"a3","loss":4,"final":0,"moves":"d7c7e3c5c6b5g3d8g4f3h6e7g6d2b6b4e2a5b3c2a6g7h8h7c8a4e8h4h5f1h3a7g8g2f2g1b1c1e1a1d1b8a8b7b2f8a3a2h1h2","ev":[2,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,0,0,0,0,0,0],"alt":{"9":["b3"],"15":["b3","a5"],"17":["e1"],"19":["a2"],"21":["h7"],"39":["f8","b8"]}},
-{"id":"kaneda:57h1","root":"kaneda","no":44,"ply":57,"mv":"h1","best":"b2","loss":0,"final":4,"moves":"d7c7e3c5c6b5g3d8g4f3h6e7g6d2b6b4e2a5b3c2a6g7h8h7c8a4e8h4h5f1h3a7g8g2f2g1b1c1e1a1d1b8a8b7a3f8h1h2b2a2","ev":[2,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4],"alt":{"9":["b3"],"15":["b3","a5"],"17":["e1"],"19":["a2"],"21":["h7"],"39":["f8","b8"]}}
+{"id":"kaneda:57h1","root":"kaneda","no":44,"ply":57,"mv":"h1","best":"b2","loss":0,"final":4,"moves":"d7c7e3c5c6b5g3d8g4f3h6e7g6d2b6b4e2a5b3c2a6g7h8h7c8a4e8h4h5f1h3a7g8g2f2g1b1c1e1a1d1b8a8b7a3f8h1h2b2a2","ev":[2,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4],"alt":{"9":["b3"],"15":["b3","a5"],"17":["e1"],"19":["a2"],"21":["h7"],"39":["f8","b8"]}},
+{"id":"nokan:main","root":"nokan","no":45,"loss":"best","final":-4,"moves":"e3d7c5e6d8g4f3b5h5h3b4c7g6h4e7f2h2c8h6g3e2c2b3d2f7e8f8g8b6g7b7b2d1a4g1c1a1b1h8h7b8f1e1h1g2a7a5a6a2a3a8","ev":[-2,-2,-3,-2,-2,-2,-2,-1,-2,-1,-2,-2,-2,-1,-2,-2,-2,-4,-4,-4,-4,-4,-4,-4,-4,-4,-4,-4,-4,-4,-4,-4,-4,-4,-4,-4,-4,-4,-4,-4,-4,-4,-4,-4,-4,-4,-4,-4,-4,-4,-4],"alt":{"8":["b4"],"10":["e7"],"16":["h6","d2"],"36":["h8"],"38":["a2"],"46":["a2"]}}
 ]};
 /*DATA-END*/
 </script>
@@ -345,7 +346,8 @@ function rootPrefix(k){ var r = (DATA.roots || []).filter(function(x){ return x.
 function rootOf(k){ return (DATA.roots || []).filter(function(x){ return x.key === k; })[0] || { key: k, prefix: "" }; }
 function multiRoot(){ return DATA && DATA.roots && DATA.roots.length > 1; }
 function rootLabel(p){ return rootOf(p.root).label || p.root; }
-function rootTag(p){ return multiRoot() ? "[" + p.root + "] " : ""; }
+function rootTag(p){ return multiRoot() ? "[" + rootLabel(p) + "] " : ""; }
+function mainNote(p){ var m = rootOf(p.root).main; return "本線" + (m ? "（" + m + "）" : ""); }
 function prepare(){
   if (!DATA) return;
   DATA.patterns.forEach(function(p){
@@ -441,12 +443,12 @@ function begin(p){
   showTab("play");
   $("kifu").textContent = p.seq;
   $("pat-info").innerHTML = describe(p);
-  say(p.ply ? "黒が " + p.ply + "手目で" + (p.loss === 0 ? "同点の別の手を打ちます" : "最善を外します") + "。白の最善手を打ってください。" : "本線。12手目は c7、そのあとは白の最善手を打ってください。");
+  say(p.ply ? "黒が " + p.ply + "手目で" + (p.loss === 0 ? "同点の別の手を打ちます" : "最善を外します") + "。白の最善手を打ってください。" : "本線。" + (rootOf(p.root).start || "白の最善手を打ってください。"));
   advance();
 }
 function describe(p){
   var st = stat(p.id);
-  var s = (multiRoot() ? "[" + rootLabel(p) + "] " : "") + "#" + p.no + "　" + (p.ply ? p.ply + "手目に黒が <b>" + p.mv + "</b>（最善 " + p.best + " より <b>" + (p.loss === 0 ? "同点" : "-" + p.loss) + "</b>）" : "本線（12手目 白c7）");
+  var s = (multiRoot() ? "[" + rootLabel(p) + "] " : "") + "#" + p.no + "　" + (p.ply ? p.ply + "手目に黒が <b>" + p.mv + "</b>（最善 " + p.best + " より <b>" + (p.loss === 0 ? "同点" : "-" + p.loss) + "</b>）" : mainNote(p));
   s += "　/ 最終評価 白" + fmt(-p.final) + "　/ 連続完走 " + st.streak + "/" + MASTER;
   return s;
 }
@@ -580,7 +582,7 @@ function renderList(){
   ps.forEach(function(p){
     var st = stat(p.id), b = document.createElement("button"); b.className = "row";
     b.innerHTML = '<span class="lv' + (p.loss === "best" ? " l-best" : "") + '">' + lvLabel(p) + '</span>' +
-      '<span><div class="t">' + rootTag(p) + "#" + p.no + "　" + (p.ply ? p.ply + "手目 黒" + p.mv + "<span class='s'>（最善 " + p.best + "）</span>" : "本線（12手目 白c7）") + '</div>' +
+      '<span><div class="t">' + rootTag(p) + "#" + p.no + "　" + (p.ply ? p.ply + "手目 黒" + p.mv + "<span class='s'>（最善 " + p.best + "）</span>" : mainNote(p)) + '</div>' +
       '<div class="s">最終 白' + fmt(-p.final) + "・" + p.steps.length + "手まで・挑戦 " + st.plays + "回</div></span>" +
       '<span class="stars' + (st.streak >= MASTER ? " done" : "") + '">' + stars(st) + "</span>";
     b.onclick = function(){ begin(p); };
@@ -597,7 +599,7 @@ function renderStat(){
   $("stat-table").innerHTML = rows;
   var all = PATS.length, md = PATS.filter(function(p){ return stat(p.id).streak >= MASTER; }).length;
   ring($("ring-stat"), md, all); $("stat-sum").textContent = "全 " + all + " パターン中 " + md + " 覚えた";
-  $("about").innerHTML = DATA ? ("入口：" + (DATA.roots || []).map(function(r){ return r.prefix.replace(/(..)/g, "$1 ").trim(); }).join(" ／ ") + "（" + Math.max.apply(null, (DATA.roots || []).map(function(r){ return r.prefix.length / 2; })) + "手目まで固定）<br>評価：" + DATA.engine + " レベル " + DATA.level + "（" + DATA.generated + " 作成）<br>黒は1か所だけ最善から 0〜4 石損する手を打ち、あとは双方最善で終局まで進みます。ただし11手目が黒d7 のときは、白の12手目を c7 に決めています。評価値は白から見た石差です。<br>中盤の評価値は Egaroucid の推定で、終盤の完全読みに入ると1〜2石動くことがあります（最終評価は実際の石差）。") : "";
+  $("about").innerHTML = DATA ? ((DATA.roots || []).map(function(r){ return r.label + "：" + r.prefix.replace(/(..)/g, "$1 ").trim() + "（" + r.prefix.length / 2 + "手目まで固定）"; }).join("<br>") + "<br>評価：" + DATA.engine + " レベル " + DATA.level + "（" + DATA.generated + " 作成）<br>金田流：黒は1か所だけ最善から 0〜4 石損する手を打ち、あとは双方最善で終局まで進みます。ただし11手目が黒d7 のときは、白の12手目を c7 に決めています。<br>ノーカン c6：17手目の黒b5 まで決めた進行で、あとは双方最善で終局まで進みます。<br>評価値は白から見た石差です。<br>中盤の評価値は Egaroucid の推定で、終盤の完全読みに入ると1〜3石動くことがあります（最終評価は実際の石差）。") : "";
 }
 function showTab(t){
   document.querySelectorAll(".tabs button").forEach(function(b){ b.classList.toggle("on", b.dataset.tab === t); });

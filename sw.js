@@ -3,7 +3,7 @@
    電波がなくても起動できるように、アプリを端末に置いておく係。
    直したら VERSION の数字を1つ上げてください。古い置き場を捨てて入れ直します。
    ========================================================================= */
-const VERSION = "v4";
+const VERSION = "v5";
 const PREFIX = "kaneda-tore-";
 const STORE = `${PREFIX}${VERSION}`;
 const FILES = [
