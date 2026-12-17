@@ -111,9 +111,6 @@ table.st td:first-child,table.st th:first-child{text-align:left}
 .cell .ck{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:bold;font-size:24px;
   z-index:4;pointer-events:none;text-shadow:0 1px 3px rgba(0,0,0,.5);animation:ck .7s ease-out forwards}
 @keyframes ck{0%{transform:scale(.2);opacity:0}35%{transform:scale(1.25);opacity:1}60%{transform:scale(1)}100%{transform:scale(1);opacity:0}}
-/* シェイク（間違い） */
-.board.shake{animation:shake .4s}
-@keyframes shake{0%,100%{transform:translateX(0)}20%{transform:translateX(-7px)}40%{transform:translateX(6px)}60%{transform:translateX(-4px)}80%{transform:translateX(2px)}}
 /* トースト通知 */
 .toast{position:fixed;left:50%;bottom:calc(env(safe-area-inset-bottom) + 24px);transform:translate(-50%,140%);opacity:0;
   background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:999px;font-size:14px;font-weight:bold;z-index:50;
@@ -491,7 +488,6 @@ function onTap(sq){
     if (!cur.wrongHere) cur.misses++;
     cur.wrongHere = true;
     cells[sq].classList.remove("bad"); void cells[sq].offsetWidth; cells[sq].classList.add("bad");
-    boardEl.classList.remove("shake"); void boardEl.offsetWidth; boardEl.classList.add("shake");
     var x = document.createElement("span"); x.className = "x"; x.textContent = "×"; cells[sq].appendChild(x);
     cells[want].classList.add("hint");
     say("× " + Rules.name(sq) + "。正解は <b>" + Rules.name(want) + "</b>（黄色の枠）。そこを打って進んでください。", "ng");
@@ -540,15 +536,14 @@ $("b-copy").onclick = function(){
 });
 $("b-reset").onclick = function(){ if (confirm("この端末の練習記録をすべて消します。よろしいですか？")) { save.stats = {}; persist(); renderList(); renderStat(); } };
 
-// おまかせ：今の絞り込みの中で、連続完走が少ない・しばらく触っていないものから
+// おまかせ：今の絞り込みの中で、挑戦の回数がいちばん少ないものから（同じ回数ならランダム）。覚えたものは後回し
 function pickNext(){
   var pool = filtered(); if (!pool.length) return null;
   var notDone = pool.filter(function(p){ return stat(p.id).streak < MASTER; });
   if (notDone.length) pool = notDone;
-  pool = pool.slice().sort(function(a, b){ var x = stat(a.id), y = stat(b.id); return (x.streak - y.streak) || (x.last - y.last); });
-  var top = pool.filter(function(p){ var s = stat(p.id), t = stat(pool[0].id); return s.streak === t.streak; });
-  var cand = top.filter(function(p){ return !cur || p !== cur.p; });
-  if (!cand.length) cand = top;
+  if (cur && pool.length > 1) pool = pool.filter(function(p){ return p !== cur.p; });   // 同じものを続けて出さない
+  var min = Math.min.apply(null, pool.map(function(p){ return stat(p.id).plays; }));
+  var cand = pool.filter(function(p){ return stat(p.id).plays === min; });
   return cand[Math.floor(Math.random() * cand.length)];
 }
 
