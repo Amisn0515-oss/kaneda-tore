@@ -3,8 +3,9 @@
    電波がなくても起動できるように、アプリを端末に置いておく係。
    直したら VERSION の数字を1つ上げてください。古い置き場を捨てて入れ直します。
    ========================================================================= */
-const VERSION = "v3";
-const STORE = `kaneda-tore-${VERSION}`;
+const VERSION = "v4";
+const PREFIX = "kaneda-tore-";
+const STORE = `${PREFIX}${VERSION}`;
 const FILES = [
   "./",
   "./index.html",
@@ -25,7 +26,7 @@ self.addEventListener("install", (e) => {
 self.addEventListener("activate", (e) => {
   e.waitUntil(
     caches.keys()
-      .then((ks) => Promise.all(ks.filter((k) => k !== STORE).map((k) => caches.delete(k))))
+      .then((ks) => Promise.all(ks.filter((k) => k.startsWith(PREFIX) && k !== STORE).map((k) => caches.delete(k))))
       .then(() => self.clients.claim())
   );
 });
